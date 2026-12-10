@@ -15,7 +15,6 @@
 [![Widths tested](https://img.shields.io/badge/Widths_Tested-4%20%7C%205%20%7C%208%20%7C%2016-purple?style=flat-square)](#-parameterization)
 [![Test executions](https://img.shields.io/badge/Test_Executions-8%2C124-blue?style=flat-square)](#-simulation-results)
 [![Failures](https://img.shields.io/badge/Failures-0-success?style=flat-square)](#-simulation-results)
-![Last commit](https://img.shields.io/github/last-commit/Samprit07/parameterized-alu-v2?style=flat-square)
 
 <h3>⚙️ Arithmetic &nbsp;•&nbsp; 🔗 Logical &nbsp;•&nbsp; ↔️ Shift &amp; Rotate &nbsp;•&nbsp; ✖️ Multiply &nbsp;•&nbsp; ➗ Divide</h3>
 
